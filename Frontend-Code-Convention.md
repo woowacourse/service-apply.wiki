@@ -2,7 +2,7 @@
 
 ### CSS
 
-- 크기 단위(*1rem은 16px이라 한다.)
+- 크기 단위(*1rem은 16px이라 가정한다.)
     - px
         - border-radius
         - box shadow
