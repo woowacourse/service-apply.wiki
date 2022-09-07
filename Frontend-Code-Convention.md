@@ -6,7 +6,7 @@
     - px
         - border-radius
         - box shadow
-    - rem
+    - rem(1rem = 16px)
         - width
         - height
         - margin
