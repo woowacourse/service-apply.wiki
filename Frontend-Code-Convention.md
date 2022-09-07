@@ -2,11 +2,11 @@
 
 ### CSS
 
-- 크기 단위
+- 크기 단위(*1rem은 16px이라 한다.)
     - px
         - border-radius
         - box shadow
-    - rem(1rem = 16px)
+    - rem 
         - width
         - height
         - margin
