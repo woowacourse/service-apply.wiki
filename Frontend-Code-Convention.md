@@ -25,7 +25,7 @@
 분리의 필요성이 있을 때(ex. 타입이 너무 많은 경우 ) [filename].types.ts 파일로 가장 가까운 경로에 선언한다.
 
 ### 상수관리
-- 상수는 const assertino을 사용한다
+- 상수는 const assertion을 사용한다
 ```javascript
 const object = {...} as const;
 ```
