@@ -32,9 +32,9 @@ const object = {...} as const;
 
 ### type vs interface
 - interface가 아닌 type alias만을 사용한다.    
-타입스크립트 버전업에 따라서 기존에 있었던 type alias 문제점이 개선되었기에 type alias로 interface 역할까지 가능하다.    
-선언 병합에서 차이가 존재하기에, 선언 병합이 필요한 상황에는 interface를 사용한다.
-type alias가 interface에 비해 상대적으로 지원하는 타입의 형식이 많다.    
+- 타입스크립트 버전업에 따라서 기존에 있었던 type alias 문제점이 개선되었기에 type alias로 interface 역할까지 가능하다.    
+- 선언 병합에서 차이가 존재하기에, 선언 병합이 필요한 상황에는 interface를 사용한다.
+- type alias가 interface에 비해 상대적으로 지원하는 타입의 형식이 많다.    
 
 ### component props
 - 컴포넌트 props의 타입선언
